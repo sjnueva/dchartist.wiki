@@ -20,4 +20,21 @@
 * ext_filename_log=.log - File extension for log files
 * ext_filename_csv=.csv - File extension for text file
 
+> Output file specification version 1
+* tradingDate
+* name
+* symbol
+* bid
+* ask
+* open
+* high
+* low;
+* close
+* volume
+* value
+
+>Methods that deal with formating sequence
+>Trade.toString()
+*Trade.HeaderToArray(TradeConfiguration tc)
+
 
