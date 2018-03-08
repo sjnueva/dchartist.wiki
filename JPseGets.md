@@ -33,7 +33,7 @@
 * volume
 * value
 
->Methods that deal with formating sequence
+>Methods that deals with formating sequence
 * Trade.toString()
 * Trade.HeaderToArray(TradeConfiguration tc)
 
