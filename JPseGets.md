@@ -1,8 +1,8 @@
 > Technology:
 * Spring Boot
-* Hibernate
-* JPA
-* HSQL
+* Hibernate (For Future Functionality)
+* JPA (For Future Functionality)
+* HSQL (For Future Functionality)
 * Pdfbox
 
 > Main Class:
