@@ -34,7 +34,7 @@
 * value
 
 >Methods that deal with formating sequence
->Trade.toString()
-*Trade.HeaderToArray(TradeConfiguration tc)
+* Trade.toString()
+* Trade.HeaderToArray(TradeConfiguration tc)
 
 
