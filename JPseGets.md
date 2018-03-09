@@ -4,6 +4,7 @@
 * JPA (For Future Functionality)
 * HSQL (For Future Functionality)
 * Pdfbox
+* Maven
 
 > Main Class:
 * DchartistJPseGetsApplication
